@@ -1,2 +1,2 @@
 print("yashwanth_tp")
-pritn("oneline")
+print("oneline")
